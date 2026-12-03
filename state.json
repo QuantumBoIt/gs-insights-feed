@@ -20201,6 +20201,35 @@
       "topic": "Macroeconomics",
       "url": "https://www.goldmansachs.com/insights/goldman-sachs-exchanges/how-ai-debt-is-reshaping-the-credit-market"
     },
+    "https://www.goldmansachs.com/insights/goldman-sachs-exchanges/how-ai-is-reshaping-the-workplace-at-goldman-sachs": {
+      "content_hash": "90d7488e44f6667b2f86bf5766b16160712b7c37a6fcfe02559b63bfbfeb2091",
+      "content_type": "Podcast",
+      "description": "Marco Argenti and Jacqueline Arthur discuss how AI is uniting technology and talent at Goldman Sachs while culture remains human.",
+      "fetched_at": "2026-12-03T15:04:44+00:00",
+      "file_path": "",
+      "lastmod": "2026-12-02T14:44:00.000Z",
+      "media": [
+        {
+          "kind": "video",
+          "local_path": "",
+          "poster": "https://www.goldmansachs.com/images/insights/goldman-sachs-exchanges/how-ai-is-reshaping-the-workplace-at-goldman-sachs/16x9.png",
+          "title": "Video",
+          "url": "https://video.goldmansachs.com/gsvideo/delivery/bcs/X26-73731_001_9666_Ep26-070_AI_Exchanges_with_Jac_Arthur_and_Marco_Argenti_FULLALT.mp4"
+        },
+        {
+          "kind": "transcript",
+          "local_path": "",
+          "poster": "",
+          "title": "Transcript",
+          "url": "https://www.goldmansachs.com/pdfs/insights/goldman-sachs-exchanges/how-ai-is-reshaping-the-workplace-at-goldman-sachs/transcript.pdf"
+        }
+      ],
+      "publish_date": "2026-12-02",
+      "removed": false,
+      "title": "How AI Is Reshaping the Workplace at Goldman Sachs ",
+      "topic": "Artificial Intelligence",
+      "url": "https://www.goldmansachs.com/insights/goldman-sachs-exchanges/how-ai-is-reshaping-the-workplace-at-goldman-sachs"
+    },
     "https://www.goldmansachs.com/insights/goldman-sachs-exchanges/how-clearlake-capitals-jose-e-feliciano-is-finding-value-across-private-markets": {
       "content_hash": "cf9d0ac39aaf88ec6608b614981079b10afecfcb4aa9bd3997513823a8551416",
       "content_type": "Podcast",

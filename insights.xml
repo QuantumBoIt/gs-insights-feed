@@ -8,14 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en-US</language>
-    <lastBuildDate>Wed, 02 Dec 2026 10:56:28 +0000</lastBuildDate>
-    <item>
-      <title>Demond Martin on Purpose, Community, and Giving What You Have</title>
-      <link>https://www.goldmansachs.com/insights/talks-at-gs/demond-martin-on-purpose-community-and-giving-what-you-have</link>
-      <description>Demond Martin, co-founder and CEO of WellWithAll, joins Kim Posnett, global co-head of Investment Banking at Goldman Sachs, to discuss his journey from rural North Carolina to Wall Street and founding a mission-driven business that reinvests 20% of its profits into health equity initiatives.</description>
-      <guid isPermaLink="false">https://www.goldmansachs.com/insights/talks-at-gs/demond-martin-on-purpose-community-and-giving-what-you-have</guid>
-      <pubDate>Wed, 05 Aug 2026 00:00:00 +0000</pubDate>
-    </item>
+    <lastBuildDate>Thu, 03 Dec 2026 15:04:44 +0000</lastBuildDate>
     <item>
       <title>How AI Debt Is Reshaping Credit Markets</title>
       <link>https://www.goldmansachs.com/insights/goldman-sachs-exchanges/how-ai-debt-is-reshaping-the-credit-market</link>
@@ -792,6 +785,14 @@
       <guid isPermaLink="false">https://www.goldmansachs.com/insights/articles/china-gdp-is-expected-to-increase-4-5-percent-in-2027</guid>
       <category>Outlooks</category>
       <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>How AI Is Reshaping the Workplace at Goldman Sachs </title>
+      <link>https://www.goldmansachs.com/insights/goldman-sachs-exchanges/how-ai-is-reshaping-the-workplace-at-goldman-sachs</link>
+      <description>Marco Argenti and Jacqueline Arthur discuss how AI is uniting technology and talent at Goldman Sachs while culture remains human.</description>
+      <guid isPermaLink="false">https://www.goldmansachs.com/insights/goldman-sachs-exchanges/how-ai-is-reshaping-the-workplace-at-goldman-sachs</guid>
+      <category>Artificial Intelligence</category>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>

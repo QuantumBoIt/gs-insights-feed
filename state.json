@@ -8179,11 +8179,11 @@
     },
     "https://www.goldmansachs.com/insights/articles/why-indian-stocks-may-help-diversify-global-portfolios-in-2027": {
       "content_hash": "aee6f63b8bb7d00519cf9bf20fb1c37f1e39a2ae9726187e70d8aee07b37e63c",
-      "content_type": "",
+      "content_type": "Article",
       "description": "Indian equities are poised for gains in 2027, boosted by a strong economy and accelerating earnings growth, after underperforming Asian markets for the last two years. ",
-      "fetched_at": "2026-12-04T13:26:33+00:00",
+      "fetched_at": "2026-12-07T08:21:01+00:00",
       "file_path": "",
-      "lastmod": "2026-12-04T09:50:55.000Z",
+      "lastmod": "2026-12-04T14:42:59.000Z",
       "media": [],
       "publish_date": "2026-12-03",
       "removed": false,
@@ -23052,6 +23052,35 @@
       "topic": "Macroeconomics",
       "url": "https://www.goldmansachs.com/insights/goldman-sachs-exchanges/the-healthcare-outlook-macro-challenges-and-biotech-innovations"
     },
+    "https://www.goldmansachs.com/insights/goldman-sachs-exchanges/the-importance-of-staying-invested-through-market-cycles": {
+      "content_hash": "03744755b840c143cf7907a8ac31145d5a90e090e6f8a1f61413c2cc6af71a0e",
+      "content_type": "Podcast",
+      "description": "Sharmin Mossavar-Rahmani explains why long-term investors should stay invested in US equities through market cycles.",
+      "fetched_at": "2026-12-07T08:20:58+00:00",
+      "file_path": "",
+      "lastmod": "2026-12-04T14:17:49.000Z",
+      "media": [
+        {
+          "kind": "video",
+          "local_path": "",
+          "poster": "https://www.goldmansachs.com/images/insights/goldman-sachs-exchanges/the-importance-of-staying-invested-through-market-cycles/16x9.jpg",
+          "title": "Video",
+          "url": "https://video.goldmansachs.com/gsvideo/delivery/bcs/X26-73530_9666_Ep26-072_Exchanges_Sharmin_Mossavar-Rahmani_FULLREV.mp4"
+        },
+        {
+          "kind": "transcript",
+          "local_path": "",
+          "poster": "",
+          "title": "Transcript",
+          "url": "https://www.goldmansachs.com/pdfs/insights/goldman-sachs-exchanges/the-importance-of-staying-invested-through-market-cycles/transcript.pdf"
+        }
+      ],
+      "publish_date": "2026-12-04",
+      "removed": false,
+      "title": "The Importance of Staying Invested Through Market Cycles",
+      "topic": "Markets",
+      "url": "https://www.goldmansachs.com/insights/goldman-sachs-exchanges/the-importance-of-staying-invested-through-market-cycles"
+    },
     "https://www.goldmansachs.com/insights/goldman-sachs-exchanges/the-markets-are-investors-betting-the-worst-is-over-for-us-inflation": {
       "content_hash": "56ae6812334c03183cd8098070f727d77c985ebcaf560fce10e761b58c776254",
       "content_type": "Podcast",
@@ -31437,6 +31466,35 @@
       "title": "Dale Earnhardt Jr., Racing to the Finish",
       "topic": "",
       "url": "https://www.goldmansachs.com/insights/talks-at-gs/dale-earnhardt-jr"
+    },
+    "https://www.goldmansachs.com/insights/talks-at-gs/dame-amanda-blanc": {
+      "content_hash": "0df6924d6af623c22a7e615d9d824fbf7975381c346dfa6c6ae76bb668681cbd",
+      "content_type": "Video",
+      "description": "Aviva CEO Dame Amanda Blanc views the ability to execute plans as a test of leadership. Clear priorities, fast decisions, and strong teams drive change.",
+      "fetched_at": "2026-12-07T08:21:00+00:00",
+      "file_path": "",
+      "lastmod": "2026-12-04T14:52:23.000Z",
+      "media": [
+        {
+          "kind": "video",
+          "local_path": "",
+          "poster": "https://www.goldmansachs.com/images/insights/goldman-sachs-talks/dame-amanda-blanc/16x9.jpg",
+          "title": "Video",
+          "url": "https://video.goldmansachs.com/gsvideo/delivery/X26-74001_9723_Ep26-048_Dame_Amanda_Blanc_Highlights_Akamai_MASTER.mp4"
+        },
+        {
+          "kind": "transcript",
+          "local_path": "",
+          "poster": "",
+          "title": "Transcript",
+          "url": "https://www.goldmansachs.com/pdfs/insights/goldman-sachs-talks/dame-amanda-blanc/transcript.pdf"
+        }
+      ],
+      "publish_date": "2026-12-04",
+      "removed": false,
+      "title": "Dame Amanda Blanc’s Playbook for Transformational Leadership",
+      "topic": "",
+      "url": "https://www.goldmansachs.com/insights/talks-at-gs/dame-amanda-blanc"
     },
     "https://www.goldmansachs.com/insights/talks-at-gs/dame-ellen-macarthur": {
       "content_hash": "79c7a6dcffc8175448994d96c858f543886d81adb7ffebf65bb533a1eb911542",
@@ -49577,6 +49635,35 @@
       "title": "Why a “Santa Rally” may be ahead",
       "topic": "Markets",
       "url": "https://www.goldmansachs.com/insights/the-markets/why-a-santa-rally-may-be-ahead"
+    },
+    "https://www.goldmansachs.com/insights/the-markets/why-ai-capex-will-impact-markets-beyond-tech-in-2027": {
+      "content_hash": "01f54e3fbba71ae460613a8849c6f1c74bb0fa73e08452cda8662e68a79ed7b7",
+      "content_type": "Podcast",
+      "description": "The Fed is expected to hike 25 basis points next week, but the path of rates in 2027 may be closely linked with the pace of AI spending, says Anshul Sehgal co-head of Fixed Income, Currencies and Commodities in Goldman Sachs FICC and Equities.",
+      "fetched_at": "2026-12-07T08:20:59+00:00",
+      "file_path": "",
+      "lastmod": "2026-12-04T14:18:35.000Z",
+      "media": [
+        {
+          "kind": "video",
+          "local_path": "",
+          "poster": "https://www.goldmansachs.com/images/insights/the-markets/why-ai-capex-will-impact-markets-beyond-tech-in-2027/16x9.jpg",
+          "title": "Video",
+          "url": "https://video.goldmansachs.com/gsvideo/delivery/X26-74045_9667-26-047_Markets_Anshul-Sehgal_v4.mp4"
+        },
+        {
+          "kind": "transcript",
+          "local_path": "",
+          "poster": "",
+          "title": "Transcript",
+          "url": "https://www.goldmansachs.com/pdfs/insights/the-markets/why-ai-capex-will-impact-markets-beyond-tech-in-2027/transcript.pdf"
+        }
+      ],
+      "publish_date": "2026-12-04",
+      "removed": false,
+      "title": "Why AI Capex Will Impact Markets Beyond Tech in 2027",
+      "topic": "Technology",
+      "url": "https://www.goldmansachs.com/insights/the-markets/why-ai-capex-will-impact-markets-beyond-tech-in-2027"
     },
     "https://www.goldmansachs.com/insights/the-markets/why-emerging-markets-could-keep-rallying": {
       "content_hash": "6dea7990ba9ec0cb460c8f7ae2a6642abbda06454c8d1e54faef8543f8399f01",

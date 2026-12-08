@@ -24435,9 +24435,9 @@
       "content_hash": "e1e72b630fe9a79d21a805640cdaa4a8063f92ed3443c53da86cc113a74cb9b2",
       "content_type": "Podcast",
       "description": "Crude oil prices remain in triple digits despite recovering supply from the Middle East, as buyers brace for more potential disruptions and investors hedge their portfolios.",
-      "fetched_at": "2026-11-10T19:46:26+00:00",
+      "fetched_at": "2026-12-08T23:35:14+00:00",
       "file_path": "",
-      "lastmod": "2026-11-10T14:34:38.000Z",
+      "lastmod": "2026-12-08T14:23:47.000Z",
       "media": [
         {
           "kind": "video",
@@ -29339,6 +29339,35 @@
       "title": "Amy Chua, Political Tribalism and American Foreign Policy",
       "topic": "",
       "url": "https://www.goldmansachs.com/insights/talks-at-gs/amy-chua"
+    },
+    "https://www.goldmansachs.com/insights/talks-at-gs/amy-hood": {
+      "content_hash": "5dccd21462d036c6c45abdce8f9e10b19c3380b6a28848e0eae48820d47c975d",
+      "content_type": "Video",
+      "description": "Amy Hood, Microsoft&#x27;s CFO, discusses how AI fits into the company&#x27;s tech stack, its semiconductor strategy, and its view on AI spending.",
+      "fetched_at": "2026-12-08T23:35:16+00:00",
+      "file_path": "",
+      "lastmod": "2026-12-08T22:10:47.000Z",
+      "media": [
+        {
+          "kind": "video",
+          "local_path": "",
+          "poster": "https://www.goldmansachs.com/images/insights/goldman-sachs-talks/amy-hood/16x9.png",
+          "title": "Video",
+          "url": "https://video.goldmansachs.com/gsvideo/delivery/bcs/X26-74142_9723_Ep26-039_TAGS_Amy_Hood_V6_HIGHLIGHTS.mp4"
+        },
+        {
+          "kind": "transcript",
+          "local_path": "",
+          "poster": "",
+          "title": "Transcript",
+          "url": "https://www.goldmansachs.com/pdfs/insights/goldman-sachs-talks/amy-hood/transcript.pdf"
+        }
+      ],
+      "publish_date": "2026-12-08",
+      "removed": false,
+      "title": "Microsoft's Amy Hood on Making AI Spending Count",
+      "topic": "",
+      "url": "https://www.goldmansachs.com/insights/talks-at-gs/amy-hood"
     },
     "https://www.goldmansachs.com/insights/talks-at-gs/anastasia-soare": {
       "content_hash": "434b9392784c5244b53871a89103d603677bee73f7472dcf71d2c625b0c14742",
@@ -48492,9 +48521,9 @@
       "content_hash": "ad65823bfe71066a6e702aa2708a016715d444574cee2c808c5859b415434d49",
       "content_type": "Podcast",
       "description": "The US midterm elections could strengthen a stock market rotation that was already underway says Lou Miller, global head of Custom Basket Trading in Goldman Sachs FICC and Equities.",
-      "fetched_at": "2026-11-09T06:40:38+00:00",
+      "fetched_at": "2026-12-08T23:35:15+00:00",
       "file_path": "",
-      "lastmod": "2026-11-06T21:14:04.000Z",
+      "lastmod": "2026-12-08T14:22:49.000Z",
       "media": [
         {
           "kind": "video",

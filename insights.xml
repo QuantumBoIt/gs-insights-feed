@@ -8,15 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en-US</language>
-    <lastBuildDate>Tue, 08 Dec 2026 02:06:52 +0000</lastBuildDate>
-    <item>
-      <title>Why the US and Japan Coordinated to Stabilize the Yen</title>
-      <link>https://www.goldmansachs.com/insights/goldman-sachs-exchanges/what-the-us-japan-currency-intervention-means-for-the-yen-rates-and-the-dollar</link>
-      <description>Japan and the US recently staged the biggest yen intervention in 15 years, helping to stabilize Japan’s currency.  Karen Fishman of Goldman Sachs Research and Praneet Shah, global head of FX options trading in Global Banking &amp;amp; Markets, explain why now, and whether another intervention might follow.</description>
-      <guid isPermaLink="false">https://www.goldmansachs.com/insights/goldman-sachs-exchanges/what-the-us-japan-currency-intervention-means-for-the-yen-rates-and-the-dollar</guid>
-      <category>Macroeconomics</category>
-      <pubDate>Wed, 12 Aug 2026 00:00:00 +0000</pubDate>
-    </item>
+    <lastBuildDate>Tue, 08 Dec 2026 23:35:16 +0000</lastBuildDate>
     <item>
       <title>The Second Space Age: How Markets, Technology, and Power Are Reshaping the Final Frontier</title>
       <link>https://www.goldmansachs.com/insights/articles/the-second-space-age-how-markets-technology-and-power-are-reshaping-the-final-frontier</link>
@@ -792,6 +784,13 @@
       <guid isPermaLink="false">https://www.goldmansachs.com/insights/articles/why-individual-investors-are-increasingly-seeking-out-alternative-assets</guid>
       <category>Alternatives &amp; Private Markets</category>
       <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Microsoft's Amy Hood on Making AI Spending Count</title>
+      <link>https://www.goldmansachs.com/insights/talks-at-gs/amy-hood</link>
+      <description>Amy Hood, Microsoft&amp;#x27;s CFO, discusses how AI fits into the company&amp;#x27;s tech stack, its semiconductor strategy, and its view on AI spending.</description>
+      <guid isPermaLink="false">https://www.goldmansachs.com/insights/talks-at-gs/amy-hood</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>

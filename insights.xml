@@ -8,23 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en-US</language>
-    <lastBuildDate>Wed, 09 Dec 2026 11:31:13 +0000</lastBuildDate>
-    <item>
-      <title>The Second Space Age: How Markets, Technology, and Power Are Reshaping the Final Frontier</title>
-      <link>https://www.goldmansachs.com/insights/articles/the-second-space-age-how-markets-technology-and-power-are-reshaping-the-final-frontier</link>
-      <description>Space is becoming a new pillar of the industrial economy, and one that is increasingly important to life on earth. This paper examines the trajectory of the emerging orbital economy. </description>
-      <guid isPermaLink="false">https://www.goldmansachs.com/insights/articles/the-second-space-age-how-markets-technology-and-power-are-reshaping-the-final-frontier</guid>
-      <category>Markets</category>
-      <pubDate>Wed, 12 Aug 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>How Inflation and Fiscal Policy Are Driving US Treasury Markets</title>
-      <link>https://www.goldmansachs.com/insights/the-markets/how-inflation-and-fiscal-policy-are-driving-us-treasury-markets</link>
-      <description>Inflation is increasingly in focus for the US bond market and the Fed, says Mike Mitchell, head of US Treasury and Inflation Trading at Goldman Sachs.</description>
-      <guid isPermaLink="false">https://www.goldmansachs.com/insights/the-markets/how-inflation-and-fiscal-policy-are-driving-us-treasury-markets</guid>
-      <category>Markets</category>
-      <pubDate>Fri, 14 Aug 2026 00:00:00 +0000</pubDate>
-    </item>
+    <lastBuildDate>Thu, 10 Dec 2026 03:10:10 +0000</lastBuildDate>
     <item>
       <title>Wellington’s Jean Hynes on the Art of Investing and Finding New Markets</title>
       <link>https://www.goldmansachs.com/insights/goldman-sachs-exchanges/wellingtons-jean-hynes-on-the-art-of-investing-and-finding-new-markets</link>
@@ -791,6 +775,22 @@
       <description>Amy Hood, Microsoft&amp;#x27;s CFO, discusses how AI fits into the company&amp;#x27;s tech stack, its semiconductor strategy, and its view on AI spending.</description>
       <guid isPermaLink="false">https://www.goldmansachs.com/insights/talks-at-gs/amy-hood</guid>
       <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Why Investors Should Seek Out ‘Balance’ in Their Portfolios in 2027</title>
+      <link>https://www.goldmansachs.com/insights/articles/why-investors-should-seek-out-balance-in-their-portfolios-in-2027</link>
+      <description>Goldman Sachs Research expects portfolios to benefit from a more balanced set of investments in 2027, as earnings growth peaks, the Federal Reserve tightens policy, and inflation cools.</description>
+      <guid isPermaLink="false">https://www.goldmansachs.com/insights/articles/why-investors-should-seek-out-balance-in-their-portfolios-in-2027</guid>
+      <category>Outlooks</category>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Why Scale Matters More in an AI Economy</title>
+      <link>https://www.goldmansachs.com/insights/goldman-sachs-exchanges/why-scale-matters-more-in-an-ai-economy</link>
+      <description>Tim Ingrassia explains why scale is helping companies navigate uncertainty and how industrial businesses are making decisions about growth and M&amp;amp;A.</description>
+      <guid isPermaLink="false">https://www.goldmansachs.com/insights/goldman-sachs-exchanges/why-scale-matters-more-in-an-ai-economy</guid>
+      <category>Artificial Intelligence</category>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>

@@ -8219,6 +8219,20 @@
       "topic": "Markets",
       "url": "https://www.goldmansachs.com/insights/articles/why-investors-should-hedge-with-gold-and-other-commodities"
     },
+    "https://www.goldmansachs.com/insights/articles/why-investors-should-seek-out-balance-in-their-portfolios-in-2027": {
+      "content_hash": "add90840cfde9c7280be31772ddba1eafc640cbee69ba609430a0271322e0d83",
+      "content_type": "Article",
+      "description": "Goldman Sachs Research expects portfolios to benefit from a more balanced set of investments in 2027, as earnings growth peaks, the Federal Reserve tightens policy, and inflation cools.",
+      "fetched_at": "2026-12-10T03:10:10+00:00",
+      "file_path": "",
+      "lastmod": "2026-12-09T16:24:37.000Z",
+      "media": [],
+      "publish_date": "2026-12-09",
+      "removed": false,
+      "title": "Why Investors Should Seek Out ‘Balance’ in Their Portfolios in 2027",
+      "topic": "Outlooks",
+      "url": "https://www.goldmansachs.com/insights/articles/why-investors-should-seek-out-balance-in-their-portfolios-in-2027"
+    },
     "https://www.goldmansachs.com/insights/articles/why-koreas-stock-market-is-forecast-to-rise-to-record-highs": {
       "content_hash": "0e559d7cb62a04c5c42f6a5c50b11b463204f628d48a4bacafb23838c6373434",
       "content_type": "Article",
@@ -24459,6 +24473,35 @@
       "title": "Why Oil Prices Are Surging Despite Recovering Supply",
       "topic": "Outlooks",
       "url": "https://www.goldmansachs.com/insights/goldman-sachs-exchanges/why-oil-prices-are-surging-despite-recovering-supply"
+    },
+    "https://www.goldmansachs.com/insights/goldman-sachs-exchanges/why-scale-matters-more-in-an-ai-economy": {
+      "content_hash": "fd043441cbf63fd79adbcd441ca0055b75a318d6645c0ae93515f92887d39ce6",
+      "content_type": "Podcast",
+      "description": "Tim Ingrassia explains why scale is helping companies navigate uncertainty and how industrial businesses are making decisions about growth and M&amp;A.",
+      "fetched_at": "2026-12-10T03:10:09+00:00",
+      "file_path": "",
+      "lastmod": "2026-12-09T13:55:24.000Z",
+      "media": [
+        {
+          "kind": "video",
+          "local_path": "",
+          "poster": "https://www.goldmansachs.com/images/insights/goldman-sachs-exchanges/why-scale-matters-more-in-an-ai-economy/16x9.jpg",
+          "title": "Video",
+          "url": "https://video.goldmansachs.com/gsvideo/delivery/bcs/X26-74037_001_9666_Ep26-069_AI_Exchanges_with_Tim_Ingrassia_FULL.mp4"
+        },
+        {
+          "kind": "transcript",
+          "local_path": "",
+          "poster": "",
+          "title": "Transcript",
+          "url": "https://www.goldmansachs.com/pdfs/insights/goldman-sachs-exchanges/why-scale-matters-more-in-an-ai-economy/transcript.pdf"
+        }
+      ],
+      "publish_date": "2026-12-09",
+      "removed": false,
+      "title": "Why Scale Matters More in an AI Economy",
+      "topic": "Artificial Intelligence",
+      "url": "https://www.goldmansachs.com/insights/goldman-sachs-exchanges/why-scale-matters-more-in-an-ai-economy"
     },
     "https://www.goldmansachs.com/insights/goldman-sachs-exchanges/why-us-recession-fears-are-likely-overblown": {
       "content_hash": "d3c8e6bfa6fa168a61e20c7ca36f980ebc4a15cb0a4456fa74fb3e4e77e14952",

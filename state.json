@@ -3967,6 +3967,20 @@
       "topic": "Artificial Intelligence",
       "url": "https://www.goldmansachs.com/insights/articles/how-procter-gamble-ceo-moeller-plans-to-use-ai"
     },
+    "https://www.goldmansachs.com/insights/articles/how-resilience-and-innovation-are-shaping-sustainable-finance": {
+      "content_hash": "ede71a4efdc582cd85c5fbd68ae9af8895d1ea9bef2536691342e5c2a90f3377",
+      "content_type": "Article",
+      "description": "Goldman Sachs’ Kara Succoso Mangone on how sustainable finance has evolved, and why energy, physical risk, nature, and AI are reshaping client priorities.",
+      "fetched_at": "2026-12-11T05:54:45+00:00",
+      "file_path": "",
+      "lastmod": "2026-12-10T18:25:20.000Z",
+      "media": [],
+      "publish_date": "2026-12-10",
+      "removed": false,
+      "title": "How Resilience and Innovation Are Shaping the Next Phase of Sustainable Finance",
+      "topic": "Energy",
+      "url": "https://www.goldmansachs.com/insights/articles/how-resilience-and-innovation-are-shaping-sustainable-finance"
+    },
     "https://www.goldmansachs.com/insights/articles/how-saudi-arabia-is-investing-to-transform-its-economy": {
       "content_hash": "42dfe8310a50e04d26f2abb5f54c7c906b5953ab0eb804f8d765eb04c03f3577",
       "content_type": "Article",
@@ -43963,6 +43977,35 @@
       "topic": "",
       "url": "https://www.goldmansachs.com/insights/talks-at-gs/william-mcraven"
     },
+    "https://www.goldmansachs.com/insights/talks-at-gs/winston-weinberg": {
+      "content_hash": "eb7e26a1e25b28c138ebcac8d605917a6c3f4604171d578863ee9036296f0d37",
+      "content_type": "Video",
+      "description": "Harvey co-founder and CEO Winston Weinberg explains how AI is reshaping legal work. He outlines the talent, pricing, and moats needed to succeed.",
+      "fetched_at": "2026-12-11T05:54:46+00:00",
+      "file_path": "",
+      "lastmod": "2026-12-10T20:11:25.000Z",
+      "media": [
+        {
+          "kind": "video",
+          "local_path": "",
+          "poster": "https://www.goldmansachs.com/images/insights/goldman-sachs-talks/winston-weinberg/16x9.jpg",
+          "title": "Video",
+          "url": "https://video.goldmansachs.com/gsvideo/delivery/X26-74179_9723_Ep26-063-Talks_at_GS_with_Winston_Weinberg-Session_Highlights.mp4"
+        },
+        {
+          "kind": "transcript",
+          "local_path": "",
+          "poster": "",
+          "title": "Transcript",
+          "url": "https://www.goldmansachs.com/pdfs/insights/goldman-sachs-talks/winston-weinberg/transcript.pdf"
+        }
+      ],
+      "publish_date": "2026-12-10",
+      "removed": false,
+      "title": "Harvey CEO Winston Weinberg on the Future of Legal and Professional Services",
+      "topic": "Artificial Intelligence",
+      "url": "https://www.goldmansachs.com/insights/talks-at-gs/winston-weinberg"
+    },
     "https://www.goldmansachs.com/insights/talks-at-gs/wise-founder-taavet-hinrikus-on-europes-tech-renaissance": {
       "content_hash": "7b345ac1ad06a5d1809991b14c7e8fd0369fefc6ff5002fc2c106bf2854b1d09",
       "content_type": "Video",
@@ -48384,9 +48427,9 @@
       "content_hash": "66f1f7069b84b9a518379c1e2d9844155b54e90a3c3105cbf90579544241f44b",
       "content_type": "Podcast",
       "description": "Elevated interest rates could pose a challenge for equity markets if tighter policy leads to less consumption, says Anshul Sehgal, global co-head of FICC, on The Markets podcast.",
-      "fetched_at": "2026-10-20T04:55:22+00:00",
+      "fetched_at": "2026-12-11T05:54:47+00:00",
       "file_path": "",
-      "lastmod": "2026-10-19T16:59:31.000Z",
+      "lastmod": "2026-12-10T19:22:41.000Z",
       "media": [
         {
           "kind": "video",

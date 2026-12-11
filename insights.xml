@@ -8,23 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en-US</language>
-    <lastBuildDate>Thu, 10 Dec 2026 03:10:10 +0000</lastBuildDate>
-    <item>
-      <title>Wellington’s Jean Hynes on the Art of Investing and Finding New Markets</title>
-      <link>https://www.goldmansachs.com/insights/goldman-sachs-exchanges/wellingtons-jean-hynes-on-the-art-of-investing-and-finding-new-markets</link>
-      <description>Jean Hynes, CEO of Wellington Management, went from joining the firm 30 35 years ago as an administrative assistant to leading the firm today. In an interview with Goldman Sachs’ Alison Mass on the Great Investors podcast, Hynes describes her career and shares what it takes to be a leading healthcare investor. what she learned from several decades of healthcare investing. I’m suggesting this edit because otherwise it sounds like she is still a healthcare investor.</description>
-      <guid isPermaLink="false">https://www.goldmansachs.com/insights/goldman-sachs-exchanges/wellingtons-jean-hynes-on-the-art-of-investing-and-finding-new-markets</guid>
-      <category>Great Investors</category>
-      <pubDate>Tue, 18 Aug 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Why ETFs Are Expected to Draw $2 Trillion in Investments in 2026 </title>
-      <link>https://www.goldmansachs.com/insights/articles/why-etfs-are-expected-to-draw-2-trillion-in-investments-in-2026</link>
-      <description>Product innovation, tax efficiency, and rising liquidity are helping drive ETF inflows to record levels.</description>
-      <guid isPermaLink="false">https://www.goldmansachs.com/insights/articles/why-etfs-are-expected-to-draw-2-trillion-in-investments-in-2026</guid>
-      <category>Markets</category>
-      <pubDate>Tue, 18 Aug 2026 00:00:00 +0000</pubDate>
-    </item>
+    <lastBuildDate>Fri, 11 Dec 2026 05:54:47 +0000</lastBuildDate>
     <item>
       <title>GS SUSTAIN: AI/Data Centers: Power Demand, Cyclical Progression, and Sustainability Implications</title>
       <link>https://www.goldmansachs.com/insights/goldman-sachs-research/gs-sustain-ai-data-centers-power-demand-cyclical-progresison-and-sustainability-implications</link>
@@ -777,6 +761,14 @@
       <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
+      <title>Why Scale Matters More in an AI Economy</title>
+      <link>https://www.goldmansachs.com/insights/goldman-sachs-exchanges/why-scale-matters-more-in-an-ai-economy</link>
+      <description>Tim Ingrassia explains why scale is helping companies navigate uncertainty and how industrial businesses are making decisions about growth and M&amp;amp;A.</description>
+      <guid isPermaLink="false">https://www.goldmansachs.com/insights/goldman-sachs-exchanges/why-scale-matters-more-in-an-ai-economy</guid>
+      <category>Artificial Intelligence</category>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <title>Why Investors Should Seek Out ‘Balance’ in Their Portfolios in 2027</title>
       <link>https://www.goldmansachs.com/insights/articles/why-investors-should-seek-out-balance-in-their-portfolios-in-2027</link>
       <description>Goldman Sachs Research expects portfolios to benefit from a more balanced set of investments in 2027, as earnings growth peaks, the Federal Reserve tightens policy, and inflation cools.</description>
@@ -785,12 +777,20 @@
       <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>Why Scale Matters More in an AI Economy</title>
-      <link>https://www.goldmansachs.com/insights/goldman-sachs-exchanges/why-scale-matters-more-in-an-ai-economy</link>
-      <description>Tim Ingrassia explains why scale is helping companies navigate uncertainty and how industrial businesses are making decisions about growth and M&amp;amp;A.</description>
-      <guid isPermaLink="false">https://www.goldmansachs.com/insights/goldman-sachs-exchanges/why-scale-matters-more-in-an-ai-economy</guid>
+      <title>Harvey CEO Winston Weinberg on the Future of Legal and Professional Services</title>
+      <link>https://www.goldmansachs.com/insights/talks-at-gs/winston-weinberg</link>
+      <description>Harvey co-founder and CEO Winston Weinberg explains how AI is reshaping legal work. He outlines the talent, pricing, and moats needed to succeed.</description>
+      <guid isPermaLink="false">https://www.goldmansachs.com/insights/talks-at-gs/winston-weinberg</guid>
       <category>Artificial Intelligence</category>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>How Resilience and Innovation Are Shaping the Next Phase of Sustainable Finance</title>
+      <link>https://www.goldmansachs.com/insights/articles/how-resilience-and-innovation-are-shaping-sustainable-finance</link>
+      <description>Goldman Sachs’ Kara Succoso Mangone on how sustainable finance has evolved, and why energy, physical risk, nature, and AI are reshaping client priorities.</description>
+      <guid isPermaLink="false">https://www.goldmansachs.com/insights/articles/how-resilience-and-innovation-are-shaping-sustainable-finance</guid>
+      <category>Energy</category>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>

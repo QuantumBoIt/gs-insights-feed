@@ -8,15 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en-US</language>
-    <lastBuildDate>Fri, 11 Dec 2026 05:54:47 +0000</lastBuildDate>
-    <item>
-      <title>GS SUSTAIN: AI/Data Centers: Power Demand, Cyclical Progression, and Sustainability Implications</title>
-      <link>https://www.goldmansachs.com/insights/goldman-sachs-research/gs-sustain-ai-data-centers-power-demand-cyclical-progresison-and-sustainability-implications</link>
-      <description>AI hyperscalers’ increased spending, server/model productivity gains and US community pushback to data center development are raising questions about how long the AI innovation cycle can continue to fuel the Reliability investment theme. </description>
-      <guid isPermaLink="false">https://www.goldmansachs.com/insights/goldman-sachs-research/gs-sustain-ai-data-centers-power-demand-cyclical-progresison-and-sustainability-implications</guid>
-      <category>Artificial Intelligence</category>
-      <pubDate>Wed, 19 Aug 2026 00:00:00 +0000</pubDate>
-    </item>
+    <lastBuildDate>Sat, 12 Dec 2026 05:54:11 +0000</lastBuildDate>
     <item>
       <title>European Stocks Defy Global Shocks with Strong Earnings Growth</title>
       <link>https://www.goldmansachs.com/insights/articles/european-stocks-defy-global-shocks-with-strong-earnings-growth</link>
@@ -791,6 +783,14 @@
       <guid isPermaLink="false">https://www.goldmansachs.com/insights/articles/how-resilience-and-innovation-are-shaping-sustainable-finance</guid>
       <category>Energy</category>
       <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Is the Bond Market Ready for More Rate Hikes?</title>
+      <link>https://www.goldmansachs.com/insights/the-markets/is-the-bond-market-ready-for-more-rate-hikes</link>
+      <description>US Treasury markets are positioned to absorb 2027 rate hikes even as inflation remains elevated, says Mike Mitchell, head of the US Treasuries and Inflation trading desks in Goldman Sachs FICC and Equities.</description>
+      <guid isPermaLink="false">https://www.goldmansachs.com/insights/the-markets/is-the-bond-market-ready-for-more-rate-hikes</guid>
+      <category>Markets</category>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>

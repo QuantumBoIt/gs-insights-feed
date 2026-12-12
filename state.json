@@ -3151,12 +3151,12 @@
       "url": "https://www.goldmansachs.com/insights/articles/global-music-revenues-are-forecast-to-double-to-200-million-in-2035"
     },
     "https://www.goldmansachs.com/insights/articles/global-music-revenues-are-forecast-to-rise-as-subscriber-growth-beats-expectations": {
-      "content_hash": "af2db74a77c62b5a4f2ec06e8b83443502c56a189910a202e668e09e88678344",
+      "content_hash": "06db538d7dd836f916e815a8fd34ca18ebf17591bab517cf2cf449434e3ef937",
       "content_type": "Article",
       "description": "Goldman Sachs Research has raised its outlook for the music industry for the first time in three years as the industry’s growth narrative evolves from one centered primarily on streaming adoption toward one focused on monetization.",
-      "fetched_at": "2026-11-06T06:52:55+00:00",
+      "fetched_at": "2026-12-12T05:54:10+00:00",
       "file_path": "",
-      "lastmod": "2026-11-05T21:28:35.000Z",
+      "lastmod": "2026-12-11T11:19:53.000Z",
       "media": [],
       "publish_date": "2026-11-05",
       "removed": false,
@@ -43981,9 +43981,9 @@
       "content_hash": "eb7e26a1e25b28c138ebcac8d605917a6c3f4604171d578863ee9036296f0d37",
       "content_type": "Video",
       "description": "Harvey co-founder and CEO Winston Weinberg explains how AI is reshaping legal work. He outlines the talent, pricing, and moats needed to succeed.",
-      "fetched_at": "2026-12-11T05:54:46+00:00",
+      "fetched_at": "2026-12-12T05:54:09+00:00",
       "file_path": "",
-      "lastmod": "2026-12-10T20:11:25.000Z",
+      "lastmod": "2026-12-11T21:41:26.000Z",
       "media": [
         {
           "kind": "video",
@@ -46541,6 +46541,35 @@
       "title": "Is the big tech trade over?",
       "topic": "Technology",
       "url": "https://www.goldmansachs.com/insights/the-markets/is-the-big-tech-trade-over"
+    },
+    "https://www.goldmansachs.com/insights/the-markets/is-the-bond-market-ready-for-more-rate-hikes": {
+      "content_hash": "39d16ed8dd608a7bbe2ff4c382266364224d70019ec22bbcb9e085d91161dfda",
+      "content_type": "Podcast",
+      "description": "US Treasury markets are positioned to absorb 2027 rate hikes even as inflation remains elevated, says Mike Mitchell, head of the US Treasuries and Inflation trading desks in Goldman Sachs FICC and Equities.",
+      "fetched_at": "2026-12-12T05:54:11+00:00",
+      "file_path": "",
+      "lastmod": "2026-12-11T15:19:24.000Z",
+      "media": [
+        {
+          "kind": "video",
+          "local_path": "",
+          "poster": "https://www.goldmansachs.com/images/insights/the-markets/is-the-bond-market-ready-for-more-rate-hikes/16x9.jpg",
+          "title": "Video",
+          "url": "https://video.goldmansachs.com/gsvideo/delivery/X27-74224_9667-26-048_Markets_Mike-Mitchell_v3.mp4"
+        },
+        {
+          "kind": "transcript",
+          "local_path": "",
+          "poster": "",
+          "title": "Transcript",
+          "url": "https://www.goldmansachs.com/pdfs/insights/the-markets/is-the-bond-market-ready-for-more-rate-hikes/transcript.pdf"
+        }
+      ],
+      "publish_date": "2026-12-11",
+      "removed": false,
+      "title": "Is the Bond Market Ready for More Rate Hikes?",
+      "topic": "Markets",
+      "url": "https://www.goldmansachs.com/insights/the-markets/is-the-bond-market-ready-for-more-rate-hikes"
     },
     "https://www.goldmansachs.com/insights/the-markets/is-the-trump-trade-just-getting-started": {
       "content_hash": "faa64861c8ff2bc9d051dd302640c1cd6d6c5015865f5c108efa869a350e7f2b",

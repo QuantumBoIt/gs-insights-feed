@@ -204,6 +204,20 @@
       "topic": "Artificial Intelligence",
       "url": "https://www.goldmansachs.com/insights/articles/ai-agents-forecast-to-boost-tech-cash-flow-as-usage-soars"
     },
+    "https://www.goldmansachs.com/insights/articles/ai-agents-go-beyond-productivity-to-drive-client-engagement": {
+      "content_hash": "51e617513fde0615f7403783df23ed712957447d958e6162b443e59b8393c460",
+      "content_type": "Article",
+      "description": "Companies are deploying AI agents to synthesize data in real time to help engage clients, as trust and security are an increasing focus.",
+      "fetched_at": "2026-12-15T19:35:03+00:00",
+      "file_path": "",
+      "lastmod": "2026-12-14T17:50:18.000Z",
+      "media": [],
+      "publish_date": "2026-12-14",
+      "removed": false,
+      "title": "AI Agents Go Beyond Productivity to Drive Client Engagement",
+      "topic": "Markets",
+      "url": "https://www.goldmansachs.com/insights/articles/ai-agents-go-beyond-productivity-to-drive-client-engagement"
+    },
     "https://www.goldmansachs.com/insights/articles/ai-agents-to-boost-productivity-and-size-of-software-market": {
       "content_hash": "7347446247c1425d39cc751caee5477059fb18a752e8742a385331b7df4a0b08",
       "content_type": "Article",
@@ -8206,12 +8220,12 @@
       "url": "https://www.goldmansachs.com/insights/articles/why-indian-stocks-may-help-diversify-global-portfolios-in-2027"
     },
     "https://www.goldmansachs.com/insights/articles/why-individual-investors-are-increasingly-seeking-out-alternative-assets": {
-      "content_hash": "70cfe8535e35bcca3a97f94471d4639b32fb3ec2141320ad01fa6ac0542edf68",
+      "content_hash": "e590ee548e70e8483784183dc4d00487a49ce99e2a7a22fda062d0917b99a806",
       "content_type": "Article",
       "description": "Wealthy individuals and families are increasingly allocating to alternative assets, seeking portfolio diversification and the potential for market beating returns.",
-      "fetched_at": "2026-12-04T13:26:32+00:00",
+      "fetched_at": "2026-12-15T19:35:09+00:00",
       "file_path": "",
-      "lastmod": "2026-12-04T09:37:38.000Z",
+      "lastmod": "2026-12-15T16:13:38.000Z",
       "media": [],
       "publish_date": "2026-12-04",
       "removed": false,
@@ -19331,6 +19345,35 @@
       "topic": "Great Investors",
       "url": "https://www.goldmansachs.com/insights/goldman-sachs-exchanges/farallon-capitals-nicolas-giauque-on-investing-for-the-long-term"
     },
+    "https://www.goldmansachs.com/insights/goldman-sachs-exchanges/finding-balance-and-opportunity-in-a-more-demanding-market": {
+      "content_hash": "562e4c4b69124b61800d0280ee0103d9c98688aaf2970418e2920acd560b39e1",
+      "content_type": "Podcast",
+      "description": "As investors navigate a more demanding market environment in 2027, Goldman Sachs&#x27; Christian Mueller-Glissmann and Alexandra Wilson-Elizondo discuss where they see potential opportunities, the importance of diversification, and how to position portfolios.",
+      "fetched_at": "2026-12-15T19:35:07+00:00",
+      "file_path": "",
+      "lastmod": "2026-12-15T13:55:18.000Z",
+      "media": [
+        {
+          "kind": "video",
+          "local_path": "",
+          "poster": "https://www.goldmansachs.com/images/insights/goldman-sachs-exchanges/finding-balance-and-opportunity-in-a-more-demanding-market/16x9.jpg",
+          "title": "Video",
+          "url": "https://video.goldmansachs.com/gsvideo/delivery/bcs/X26-74264_9666_Ep26-074_Exchanges_Alexandra_and_Christian_FULL.mp4"
+        },
+        {
+          "kind": "transcript",
+          "local_path": "",
+          "poster": "",
+          "title": "Transcript",
+          "url": "https://www.goldmansachs.com/pdfs/insights/goldman-sachs-exchanges/finding-balance-and-opportunity-in-a-more-demanding-market/transcript.pdf"
+        }
+      ],
+      "publish_date": "2026-12-15",
+      "removed": false,
+      "title": "Finding Balance and Opportunity in a More Demanding Market",
+      "topic": "Outlooks",
+      "url": "https://www.goldmansachs.com/insights/goldman-sachs-exchanges/finding-balance-and-opportunity-in-a-more-demanding-market"
+    },
     "https://www.goldmansachs.com/insights/goldman-sachs-exchanges/finding-the-right-problems-how-sutter-hill-ventures-mike-speiser-creates-great-companies": {
       "content_hash": "abcc620dc334aa68e73a74effebc16c2b8b0a55aecb4cdf2a491d57d4239a536",
       "content_type": "Podcast",
@@ -28607,9 +28650,9 @@
       "content_hash": "60f2a89b63b7232e87933283fc2ffe4a29480c431603641ffb2bcb999cbe746a",
       "content_type": "",
       "description": "Explore the 2027 Outlooks from across Goldman Sachs, from specialists on the trading floor to economists and analysts from the global research team.",
-      "fetched_at": "2026-12-04T13:26:34+00:00",
+      "fetched_at": "2026-12-15T19:35:04+00:00",
       "file_path": "",
-      "lastmod": "2026-12-03T21:55:29.000Z",
+      "lastmod": "2026-12-14T18:53:00.000Z",
       "media": [],
       "publish_date": "",
       "removed": false,
@@ -30190,6 +30233,35 @@
       "title": "Beth Comstock, Creating a Culture of Innovation",
       "topic": "",
       "url": "https://www.goldmansachs.com/insights/talks-at-gs/beth-comstock"
+    },
+    "https://www.goldmansachs.com/insights/talks-at-gs/betsy-smith": {
+      "content_hash": "542a38478343ffccd991b61bb0d8b9b828ff2fdc9d8d6c6a9867d6b6be3b067f",
+      "content_type": "Video",
+      "description": "Betsy Smith, president and CEO of the Central Park Conservancy, says philanthropy enables long-term stewardship, while excellence sustains the model.",
+      "fetched_at": "2026-12-15T19:35:10+00:00",
+      "file_path": "",
+      "lastmod": "2026-12-15T18:57:29.000Z",
+      "media": [
+        {
+          "kind": "video",
+          "local_path": "",
+          "poster": "https://www.goldmansachs.com/images/insights/goldman-sachs-talks/betsy-smith/16x9.jpg",
+          "title": "Video",
+          "url": "https://video.goldmansachs.com/gsvideo/delivery/bcs/X26-74261_9723_Ep26-042_TAGS_Betsy_Smith_V5_HIGHLIGHTS.mp4"
+        },
+        {
+          "kind": "transcript",
+          "local_path": "",
+          "poster": "",
+          "title": "Transcript",
+          "url": "https://www.goldmansachs.com/pdfs/insights/goldman-sachs-talks/betsy-smith"
+        }
+      ],
+      "publish_date": "2026-12-15",
+      "removed": false,
+      "title": "Central Park Conservancy CEO Betsy Smith on Philanthropy and the Future of the Park",
+      "topic": "",
+      "url": "https://www.goldmansachs.com/insights/talks-at-gs/betsy-smith"
     },
     "https://www.goldmansachs.com/insights/talks-at-gs/bill-bynum": {
       "content_hash": "6c103551bfe2617b37e30a98b2c689b55833b198591a5a6f8db32e7e504e9092",
@@ -43981,9 +44053,9 @@
       "content_hash": "eb7e26a1e25b28c138ebcac8d605917a6c3f4604171d578863ee9036296f0d37",
       "content_type": "Video",
       "description": "Harvey co-founder and CEO Winston Weinberg explains how AI is reshaping legal work. He outlines the talent, pricing, and moats needed to succeed.",
-      "fetched_at": "2026-12-12T05:54:09+00:00",
+      "fetched_at": "2026-12-15T19:35:05+00:00",
       "file_path": "",
-      "lastmod": "2026-12-11T21:41:26.000Z",
+      "lastmod": "2026-12-14T14:51:25.000Z",
       "media": [
         {
           "kind": "video",
@@ -51112,6 +51184,28 @@
       "title": "(De)Globalization Ahead?",
       "topic": "Trade",
       "url": "https://www.goldmansachs.com/insights/top-of-mind/de-globalization-ahead"
+    },
+    "https://www.goldmansachs.com/insights/top-of-mind/election-reflections": {
+      "content_hash": "f7c1ba70026f2b861ae365f3131f1aaf324f5475c1699406a16963cc793f624f",
+      "content_type": "Report",
+      "description": "The &quot;blue tsunami&quot; in the US midterm elections, President Lula’s come-from-behind win in Brazil, and recent and expected shifts to the right in a slew of European elections are reshaping the global political landscape. ",
+      "fetched_at": "2026-12-15T19:35:06+00:00",
+      "file_path": "",
+      "lastmod": "2026-12-11T17:12:08.000Z",
+      "media": [
+        {
+          "kind": "pdf-report",
+          "local_path": "",
+          "poster": "",
+          "title": "Read Report",
+          "url": "https://www.goldmansachs.com/pdfs/insights/goldman-sachs-research/election-reflections/redacted-report.pdf"
+        }
+      ],
+      "publish_date": "2026-12-14",
+      "removed": false,
+      "title": "Election Reflections",
+      "topic": "Geopolitics",
+      "url": "https://www.goldmansachs.com/insights/top-of-mind/election-reflections"
     },
     "https://www.goldmansachs.com/insights/top-of-mind/equity-bear-market-a-paradigm-shift": {
       "content_hash": "a684a18a065929bd9d2373bb2b327d1c73217ba3746ae0cf4d0f97117fb11dbc",

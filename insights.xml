@@ -8,31 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en-US</language>
-    <lastBuildDate>Thu, 17 Dec 2026 05:57:25 +0000</lastBuildDate>
-    <item>
-      <title>What Is the Outlook for Diesel and Gasoline Supplies?</title>
-      <link>https://www.goldmansachs.com/insights/the-markets/what-is-the-outlook-for-diesel-and-gasoline-supplies</link>
-      <description>The tightness in supplies of refined products like diesel, gasoline, and jet fuel is likely to persist amid the ongoing disruption to traffic through the Strait of Hormuz, says Nitin Jindal, head of Global Commodities in Goldman Sachs FICC and Equities, on The Markets podcast.</description>
-      <guid isPermaLink="false">https://www.goldmansachs.com/insights/the-markets/what-is-the-outlook-for-diesel-and-gasoline-supplies</guid>
-      <category>Energy</category>
-      <pubDate>Fri, 28 Aug 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Gold Is Forecast to Climb as Central Banks Buy the Precious Metal</title>
-      <link>https://www.goldmansachs.com/insights/articles/gold-is-forecast-to-climb-as-central-banks-buy-the-precious-metal</link>
-      <description>Goldman Sachs Research expects gold to rise to $4,900/toz by the end of 2026, supported by demand from central banks and declining expectations of US rate hikes.</description>
-      <guid isPermaLink="false">https://www.goldmansachs.com/insights/articles/gold-is-forecast-to-climb-as-central-banks-buy-the-precious-metal</guid>
-      <category>Markets</category>
-      <pubDate>Fri, 28 Aug 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>The Outlook for Data Center Power Demand as AI Token Use Grows</title>
-      <link>https://www.goldmansachs.com/insights/goldman-sachs-exchanges/the-outlook-for-data-center-power-demand-as-ai-token-use-grows</link>
-      <description>Brian Singer and Carly Davenport of Goldman Sachs Research discuss the biggest bottlenecks for data centers and why they expect global data center power demand to rise 170% by 2030.</description>
-      <guid isPermaLink="false">https://www.goldmansachs.com/insights/goldman-sachs-exchanges/the-outlook-for-data-center-power-demand-as-ai-token-use-grows</guid>
-      <category>Artificial Intelligence</category>
-      <pubDate>Tue, 01 Sep 2026 00:00:00 +0000</pubDate>
-    </item>
+    <lastBuildDate>Thu, 17 Dec 2026 17:56:23 +0000</lastBuildDate>
     <item>
       <title>Chairman and CEO David Solomon Joins CNBC to Discuss His Outlook for the US Economy</title>
       <link>https://www.goldmansachs.com/insights/videos/cnbc-david-solomon-on-us-economy-outlook</link>
@@ -792,6 +768,29 @@
       <guid isPermaLink="false">https://www.goldmansachs.com/insights/goldman-sachs-exchanges/finding-balance-and-opportunity-in-a-more-demanding-market</guid>
       <category>Outlooks</category>
       <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>How Fast Will Power Capacity for US Data Centers Grow?</title>
+      <link>https://www.goldmansachs.com/insights/articles/how-fast-will-power-capacity-for-us-data-centers-grow</link>
+      <description>Power capacity for data centers is expected to accelerate as more facilities come online that are also larger and have higher power density.</description>
+      <guid isPermaLink="false">https://www.goldmansachs.com/insights/articles/how-fast-will-power-capacity-for-us-data-centers-grow</guid>
+      <category>Artificial Intelligence</category>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Sal Khan on the Evolution of Learning in the AI Age</title>
+      <link>https://www.goldmansachs.com/insights/talks-at-gs/sal-khan</link>
+      <description>Sal Khan, founder and CEO of the nonprofit Khan Academy, explains how AI can to expand access to personalized education for all. The goal is to help every learner reach their full potential.</description>
+      <guid isPermaLink="false">https://www.goldmansachs.com/insights/talks-at-gs/sal-khan</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Graham Capital on Macro Investing, AI, and Market Volatility</title>
+      <link>https://www.goldmansachs.com/insights/goldman-sachs-exchanges/graham-capital-on-macro-investing-ai-and-market-volatility</link>
+      <description>Graham Capital Management founder Ken Tropin discusses macro investing, volatile interest rates, AI financing, and hedge fund risk management.</description>
+      <guid isPermaLink="false">https://www.goldmansachs.com/insights/goldman-sachs-exchanges/graham-capital-on-macro-investing-ai-and-market-volatility</guid>
+      <category>Great Investors</category>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>

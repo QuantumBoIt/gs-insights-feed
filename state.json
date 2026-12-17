@@ -3743,6 +3743,20 @@
       "topic": "Geopolitics",
       "url": "https://www.goldmansachs.com/insights/articles/how-europe-can-replace-russian-gas-and-still-achieve-its-net-zero-emissions"
     },
+    "https://www.goldmansachs.com/insights/articles/how-fast-will-power-capacity-for-us-data-centers-grow": {
+      "content_hash": "1c662788ae3872667765480b3c07aec2d8d6c8d2a86ad85d117454e0329904df",
+      "content_type": "Article",
+      "description": "Power capacity for data centers is expected to accelerate as more facilities come online that are also larger and have higher power density.",
+      "fetched_at": "2026-12-17T17:56:23+00:00",
+      "file_path": "",
+      "lastmod": "2026-12-17T16:31:50.000Z",
+      "media": [],
+      "publish_date": "2026-12-17",
+      "removed": false,
+      "title": "How Fast Will Power Capacity for US Data Centers Grow?",
+      "topic": "Artificial Intelligence",
+      "url": "https://www.goldmansachs.com/insights/articles/how-fast-will-power-capacity-for-us-data-centers-grow"
+    },
     "https://www.goldmansachs.com/insights/articles/how-generative-ai-tools-are-changing-systematic-investing": {
       "content_hash": "0e4fa689befe353016a908049034832c845da251fb2e25d220d24f2ac4012195",
       "content_type": "Article",
@@ -19997,6 +20011,35 @@
       "title": "Goldman Sachs International’s Co-CEOs on Europe’s Opportunity, AI, and Market Volatility",
       "topic": "",
       "url": "https://www.goldmansachs.com/insights/goldman-sachs-exchanges/goldman-sachs-internationals-co-ceos-on-europes-opportunity-ai-and-market-volatility"
+    },
+    "https://www.goldmansachs.com/insights/goldman-sachs-exchanges/graham-capital-on-macro-investing-ai-and-market-volatility": {
+      "content_hash": "ccf04da92a2b5c4ff5e01195f19fafb806f0919b679ae61450cea29526b36550",
+      "content_type": "Podcast",
+      "description": "Graham Capital Management founder Ken Tropin discusses macro investing, volatile interest rates, AI financing, and hedge fund risk management.",
+      "fetched_at": "2026-12-17T17:56:19+00:00",
+      "file_path": "",
+      "lastmod": "2026-12-17T13:42:45.000Z",
+      "media": [
+        {
+          "kind": "video",
+          "local_path": "",
+          "poster": "https://www.goldmansachs.com/images/insights/goldman-sachs-exchanges/graham-capital-on-macro-investing-ai-and-market-volatility/16x9.jpg",
+          "title": "Video",
+          "url": "https://video.goldmansachs.com/gsvideo/delivery/bcs/X26-74346_005_9666_Ep26-080_GIP_Ken_Tropin_FULL.mp4"
+        },
+        {
+          "kind": "transcript",
+          "local_path": "",
+          "poster": "",
+          "title": "Transcript",
+          "url": "https://www.goldmansachs.com/pdfs/insights/goldman-sachs-exchanges/graham-capital-on-macro-investing-ai-and-market-volatility/transcript.pdf"
+        }
+      ],
+      "publish_date": "2026-12-17",
+      "removed": false,
+      "title": "Graham Capital on Macro Investing, AI, and Market Volatility",
+      "topic": "Great Investors",
+      "url": "https://www.goldmansachs.com/insights/goldman-sachs-exchanges/graham-capital-on-macro-investing-ai-and-market-volatility"
     },
     "https://www.goldmansachs.com/insights/goldman-sachs-exchanges/great-investors-ares-arougheti-mike": {
       "content_hash": "0ac87243a220f3b2e916629bae9e082f3ccf8ea04e0f8cb056db952264216e10",
@@ -41949,6 +41992,35 @@
       "title": "Safi Bahcall, Author of Loonshots",
       "topic": "",
       "url": "https://www.goldmansachs.com/insights/talks-at-gs/safi-bahcall"
+    },
+    "https://www.goldmansachs.com/insights/talks-at-gs/sal-khan": {
+      "content_hash": "e22be865d390f699686618720c0a77df3be9878f9af3c61c143fce62db0f107c",
+      "content_type": "Video",
+      "description": "Sal Khan, founder and CEO of the nonprofit Khan Academy, explains how AI can to expand access to personalized education for all. The goal is to help every learner reach their full potential.",
+      "fetched_at": "2026-12-17T17:56:20+00:00",
+      "file_path": "",
+      "lastmod": "2026-12-17T16:03:02.000Z",
+      "media": [
+        {
+          "kind": "video",
+          "local_path": "",
+          "poster": "https://www.goldmansachs.com/images/insights/goldman-sachs-talks/sal-khan/16x9.jpg",
+          "title": "Video",
+          "url": "https://video.goldmansachs.com/gsvideo/delivery/bcs/X26-74398_9723_Ep26-053_TAGS_Sal_Khan_V4_HIGHLIGHTS.mp4"
+        },
+        {
+          "kind": "transcript",
+          "local_path": "",
+          "poster": "",
+          "title": "Transcript",
+          "url": "https://www.goldmansachs.com/pdfs/insights/goldman-sachs-talks/sal-khan/transcript.pdf"
+        }
+      ],
+      "publish_date": "2026-12-17",
+      "removed": false,
+      "title": "Sal Khan on the Evolution of Learning in the AI Age",
+      "topic": "",
+      "url": "https://www.goldmansachs.com/insights/talks-at-gs/sal-khan"
     },
     "https://www.goldmansachs.com/insights/talks-at-gs/samantha-power": {
       "content_hash": "6f95c17fe53544e00f7abec014e76e423f0488b5b3c8dda75fd564f5de25b354",

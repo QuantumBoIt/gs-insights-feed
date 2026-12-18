@@ -47139,6 +47139,35 @@
       "topic": "Macroeconomics",
       "url": "https://www.goldmansachs.com/insights/the-markets/normalizing-inflation-are-hard-yards-ahead"
     },
+    "https://www.goldmansachs.com/insights/the-markets/oil-gold-and-copper-the-impact-of-geopolitics-and-ai": {
+      "content_hash": "4b04bb1944c499f29410dbae16dab72449131a349934f7110c7c4b37dc41d98c",
+      "content_type": "Podcast",
+      "description": "Geopolitics and artificial intelligence are driving the markets for natural gas, gold, copper, and US power says Sarah Kiernan in Goldman Sachs FICC and Equities on the Markets podcast. ",
+      "fetched_at": "2026-12-18T17:43:49+00:00",
+      "file_path": "",
+      "lastmod": "2026-12-18T13:58:52.000Z",
+      "media": [
+        {
+          "kind": "video",
+          "local_path": "",
+          "poster": "https://www.goldmansachs.com/images/insights/the-markets/oil-gold-and-copper-the-impact-of-geopolitics-and-ai/16x9.jpg",
+          "title": "Video",
+          "url": "https://video.goldmansachs.com/gsvideo/delivery/X26-74407_9667_Ep26-049_Markets_Sarah-Kiernan_v2.mp4"
+        },
+        {
+          "kind": "transcript",
+          "local_path": "",
+          "poster": "",
+          "title": "Transcript",
+          "url": "https://www.goldmansachs.com/pdfs/insights/the-markets/oil-gold-and-copper-the-impact-of-geopolitics-and-ai/transcript.pdf"
+        }
+      ],
+      "publish_date": "2026-12-18",
+      "removed": false,
+      "title": "Oil, Gold, and Copper: The Impact of Geopolitics and AI",
+      "topic": "Markets",
+      "url": "https://www.goldmansachs.com/insights/the-markets/oil-gold-and-copper-the-impact-of-geopolitics-and-ai"
+    },
     "https://www.goldmansachs.com/insights/the-markets/opportunities-amidst-historic-volatility": {
       "content_hash": "1fbba48cfaeb98bb08ba55751ee76d54cb1629e665c1e9ec65b8eb4567f2ca37",
       "content_type": "Podcast",

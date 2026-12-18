@@ -8,15 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en-US</language>
-    <lastBuildDate>Fri, 18 Dec 2026 05:28:47 +0000</lastBuildDate>
-    <item>
-      <title>Is AI Impacting Global Labor Markets?</title>
-      <link>https://www.goldmansachs.com/insights/articles/is-ai-impacting-global-labor-markets</link>
-      <description>AI adoption is highest in France, the US and the Netherlands, according to Goldman Sachs Research, and there are signs that hiring has slowed in industries that are most exposed to AI.</description>
-      <guid isPermaLink="false">https://www.goldmansachs.com/insights/articles/is-ai-impacting-global-labor-markets</guid>
-      <category>Macroeconomics</category>
-      <pubDate>Thu, 03 Sep 2026 00:00:00 +0000</pubDate>
-    </item>
+    <lastBuildDate>Fri, 18 Dec 2026 17:43:49 +0000</lastBuildDate>
     <item>
       <title>Why Gold Is Expected to Rise to Record Highs</title>
       <link>https://www.goldmansachs.com/insights/the-markets/why-gold-is-expected-to-rise-to-record-highs</link>
@@ -762,14 +754,6 @@
       <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>Australia in Focus: Capital, Compute, and Competition Down Under</title>
-      <link>https://www.goldmansachs.com/insights/articles/australia-in-focus-capital-compute-and-competition-down-under</link>
-      <description>Australia is a critical player in a more competitive and complex world.</description>
-      <guid isPermaLink="false">https://www.goldmansachs.com/insights/articles/australia-in-focus-capital-compute-and-competition-down-under</guid>
-      <category>Markets</category>
-      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
       <title>Sal Khan on the Evolution of Learning in the AI Age</title>
       <link>https://www.goldmansachs.com/insights/talks-at-gs/sal-khan</link>
       <description>Sal Khan, founder and CEO of the nonprofit Khan Academy, explains how AI can to expand access to personalized education for all. The goal is to help every learner reach their full potential.</description>
@@ -791,6 +775,22 @@
       <guid isPermaLink="false">https://www.goldmansachs.com/insights/articles/how-fast-will-power-capacity-for-us-data-centers-grow</guid>
       <category>Artificial Intelligence</category>
       <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Australia in Focus: Capital, Compute, and Competition Down Under</title>
+      <link>https://www.goldmansachs.com/insights/articles/australia-in-focus-capital-compute-and-competition-down-under</link>
+      <description>Australia is a critical player in a more competitive and complex world.</description>
+      <guid isPermaLink="false">https://www.goldmansachs.com/insights/articles/australia-in-focus-capital-compute-and-competition-down-under</guid>
+      <category>Markets</category>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Oil, Gold, and Copper: The Impact of Geopolitics and AI</title>
+      <link>https://www.goldmansachs.com/insights/the-markets/oil-gold-and-copper-the-impact-of-geopolitics-and-ai</link>
+      <description>Geopolitics and artificial intelligence are driving the markets for natural gas, gold, copper, and US power says Sarah Kiernan in Goldman Sachs FICC and Equities on the Markets podcast. </description>
+      <guid isPermaLink="false">https://www.goldmansachs.com/insights/the-markets/oil-gold-and-copper-the-impact-of-geopolitics-and-ai</guid>
+      <category>Markets</category>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>

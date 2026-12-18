@@ -571,6 +571,28 @@
       "topic": "Macroeconomics",
       "url": "https://www.goldmansachs.com/insights/articles/asianomics-in-america-article"
     },
+    "https://www.goldmansachs.com/insights/articles/australia-in-focus-capital-compute-and-competition-down-under": {
+      "content_hash": "8b34dc337f9a0a72f7f71fe4b7081436f185c27d80596a34acd3f8d9f854c5d6",
+      "content_type": "Article",
+      "description": "Australia is a critical player in a more competitive and complex world.",
+      "fetched_at": "2026-12-18T05:28:47+00:00",
+      "file_path": "",
+      "lastmod": "2026-12-17T20:53:21.000Z",
+      "media": [
+        {
+          "kind": "pdf-report",
+          "local_path": "",
+          "poster": "",
+          "title": "Download the Interview",
+          "url": "https://www.goldmansachs.com/what-we-do/global-institute/articles/australia-in-focus-capital-compute-and-competition-down-under/gsgi-australia-in-focus-dialogue.pdf"
+        }
+      ],
+      "publish_date": "2026-12-17",
+      "removed": false,
+      "title": "Australia in Focus: Capital, Compute, and Competition Down Under",
+      "topic": "Markets",
+      "url": "https://www.goldmansachs.com/insights/articles/australia-in-focus-capital-compute-and-competition-down-under"
+    },
     "https://www.goldmansachs.com/insights/articles/autonomous-vehicle-market-forecast-to-grow-ridesharing-presence": {
       "content_hash": "ba36d213ed9fd17b487d23cba28eb40e62f069557ee6ae326d361f7ddb94f181",
       "content_type": "Article",

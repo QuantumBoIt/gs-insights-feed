@@ -8,15 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en-US</language>
-    <lastBuildDate>Thu, 17 Dec 2026 17:56:23 +0000</lastBuildDate>
-    <item>
-      <title>Chairman and CEO David Solomon Joins CNBC to Discuss His Outlook for the US Economy</title>
-      <link>https://www.goldmansachs.com/insights/videos/cnbc-david-solomon-on-us-economy-outlook</link>
-      <description>David Solomon joined CNBC from the recent G20 meeting to share a constructive US economic outlook.</description>
-      <guid isPermaLink="false">https://www.goldmansachs.com/insights/videos/cnbc-david-solomon-on-us-economy-outlook</guid>
-      <category>Markets</category>
-      <pubDate>Thu, 03 Sep 2026 00:00:00 +0000</pubDate>
-    </item>
+    <lastBuildDate>Fri, 18 Dec 2026 05:28:47 +0000</lastBuildDate>
     <item>
       <title>Is AI Impacting Global Labor Markets?</title>
       <link>https://www.goldmansachs.com/insights/articles/is-ai-impacting-global-labor-markets</link>
@@ -770,11 +762,11 @@
       <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>How Fast Will Power Capacity for US Data Centers Grow?</title>
-      <link>https://www.goldmansachs.com/insights/articles/how-fast-will-power-capacity-for-us-data-centers-grow</link>
-      <description>Power capacity for data centers is expected to accelerate as more facilities come online that are also larger and have higher power density.</description>
-      <guid isPermaLink="false">https://www.goldmansachs.com/insights/articles/how-fast-will-power-capacity-for-us-data-centers-grow</guid>
-      <category>Artificial Intelligence</category>
+      <title>Australia in Focus: Capital, Compute, and Competition Down Under</title>
+      <link>https://www.goldmansachs.com/insights/articles/australia-in-focus-capital-compute-and-competition-down-under</link>
+      <description>Australia is a critical player in a more competitive and complex world.</description>
+      <guid isPermaLink="false">https://www.goldmansachs.com/insights/articles/australia-in-focus-capital-compute-and-competition-down-under</guid>
+      <category>Markets</category>
       <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
@@ -790,6 +782,14 @@
       <description>Graham Capital Management founder Ken Tropin discusses macro investing, volatile interest rates, AI financing, and hedge fund risk management.</description>
       <guid isPermaLink="false">https://www.goldmansachs.com/insights/goldman-sachs-exchanges/graham-capital-on-macro-investing-ai-and-market-volatility</guid>
       <category>Great Investors</category>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>How Fast Will Power Capacity for US Data Centers Grow?</title>
+      <link>https://www.goldmansachs.com/insights/articles/how-fast-will-power-capacity-for-us-data-centers-grow</link>
+      <description>Power capacity for data centers is expected to accelerate as more facilities come online that are also larger and have higher power density.</description>
+      <guid isPermaLink="false">https://www.goldmansachs.com/insights/articles/how-fast-will-power-capacity-for-us-data-centers-grow</guid>
+      <category>Artificial Intelligence</category>
       <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>

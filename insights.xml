@@ -8,15 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en-US</language>
-    <lastBuildDate>Mon, 21 Dec 2026 05:45:58 +0000</lastBuildDate>
-    <item>
-      <title>Dipan Patel on Permira’s ‘Artisanal’ Approach to Private Equity</title>
-      <link>https://www.goldmansachs.com/insights/goldman-sachs-exchanges/dipan-patel-on-permiras-artisanal-approach-to-private-equity</link>
-      <description>On Goldman Sachs Exchanges: Great Investors, Permira’s Dipan Patel discusses the growing divide among private equity firms as competition increases.</description>
-      <guid isPermaLink="false">https://www.goldmansachs.com/insights/goldman-sachs-exchanges/dipan-patel-on-permiras-artisanal-approach-to-private-equity</guid>
-      <category>Great Investors</category>
-      <pubDate>Fri, 04 Sep 2026 00:00:00 +0000</pubDate>
-    </item>
+    <lastBuildDate>Mon, 21 Dec 2026 21:05:47 +0000</lastBuildDate>
     <item>
       <title>How Will Less Fed Transparency Affect Markets and the Economy?</title>
       <link>https://www.goldmansachs.com/insights/goldman-sachs-exchanges/how-will-less-fed-transparency-affect-markets-and-the-economy</link>
@@ -791,6 +783,13 @@
       <guid isPermaLink="false">https://www.goldmansachs.com/insights/the-markets/oil-gold-and-copper-the-impact-of-geopolitics-and-ai</guid>
       <category>Markets</category>
       <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>World Cup Star Sir Geoff Hurst and Grassroot Soccer's Rachel Riley MBE: The Power of Sport</title>
+      <link>https://www.goldmansachs.com/insights/talks-at-gs/sir-geoff-hurst-and-rachel-riley</link>
+      <description>Sir Geoff Hurst and Rachel Riley MBE believe football can unite communities. Hurst, who helped England win the World Cup in 1966, and Riley,  Grassroot Soccer&amp;#x27;s U.K Board Chair &amp;amp; Global Ambassador, explore how leadership and the power of football can lead to global change.</description>
+      <guid isPermaLink="false">https://www.goldmansachs.com/insights/talks-at-gs/sir-geoff-hurst-and-rachel-riley</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>

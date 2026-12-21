@@ -42547,6 +42547,35 @@
       "topic": "Strategy & Leadership",
       "url": "https://www.goldmansachs.com/insights/talks-at-gs/sherry-turkle"
     },
+    "https://www.goldmansachs.com/insights/talks-at-gs/sir-geoff-hurst-and-rachel-riley": {
+      "content_hash": "5921f9af92c48c91d787446e1020d09fc634751c53e507405353fd31a8c1bd7a",
+      "content_type": "Video",
+      "description": "Sir Geoff Hurst and Rachel Riley MBE believe football can unite communities. Hurst, who helped England win the World Cup in 1966, and Riley,  Grassroot Soccer&#x27;s U.K Board Chair &amp; Global Ambassador, explore how leadership and the power of football can lead to global change.",
+      "fetched_at": "2026-12-21T21:05:47+00:00",
+      "file_path": "",
+      "lastmod": "2026-12-21T17:13:29.000Z",
+      "media": [
+        {
+          "kind": "video",
+          "local_path": "",
+          "poster": "https://www.goldmansachs.com/images/insights/goldman-sachs-talks/sir-geoff-hurst-and-rachel-riley/16x9.jpg",
+          "title": "Video",
+          "url": "https://video.goldmansachs.com/gsvideo/delivery/X26-74421_9723_Ep26-028-Talks_at_GS_with_Sir_Geoff_Hurst_and_Rachel_Riley.mp4"
+        },
+        {
+          "kind": "transcript",
+          "local_path": "",
+          "poster": "",
+          "title": "Transcript",
+          "url": "https://www.goldmansachs.com/pdfs/insights/goldman-sachs-talks/sir-geoff-hurst-and-rachel-riley/transcript.pdf"
+        }
+      ],
+      "publish_date": "2026-12-21",
+      "removed": false,
+      "title": "World Cup Star Sir Geoff Hurst and Grassroot Soccer's Rachel Riley MBE: The Power of Sport",
+      "topic": "",
+      "url": "https://www.goldmansachs.com/insights/talks-at-gs/sir-geoff-hurst-and-rachel-riley"
+    },
     "https://www.goldmansachs.com/insights/talks-at-gs/stacey-cunningham": {
       "content_hash": "b2c04f199f34c7b72043386645d87cf1e795d069c297a1fe60ca412dcc605c94",
       "content_type": "Video",

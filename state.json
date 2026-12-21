@@ -50893,6 +50893,28 @@
       "topic": "Outlooks",
       "url": "https://www.goldmansachs.com/insights/top-of-mind/2025-4-themes-in-charts"
     },
+    "https://www.goldmansachs.com/insights/top-of-mind/2026-three-themes-in-charts": {
+      "content_hash": "f30f889376b80be2089eb56bac7f7f2786276393de2fae0082b968c48631ee77",
+      "content_type": "Report",
+      "description": "A year-end edition of Top of Mind, chronicling geopolitical developments, a new Fed regime, and AI. ",
+      "fetched_at": "2026-12-21T05:45:58+00:00",
+      "file_path": "",
+      "lastmod": "2026-12-18T18:27:00.000Z",
+      "media": [
+        {
+          "kind": "pdf-report",
+          "local_path": "",
+          "poster": "",
+          "title": "Read Report",
+          "url": "https://www.goldmansachs.com/pdfs/insights/goldman-sachs-research/2026-three-themes-in-charts/TOM-2026-Summary-Redacted.pdf"
+        }
+      ],
+      "publish_date": "2026-12-18",
+      "removed": false,
+      "title": "2026: 3 Themes in Charts",
+      "topic": "Markets",
+      "url": "https://www.goldmansachs.com/insights/top-of-mind/2026-three-themes-in-charts"
+    },
     "https://www.goldmansachs.com/insights/top-of-mind/ai-in-a-bubble": {
       "content_hash": "1526b853961982018cc3316120beab45c520988aba94e138e16bb9937724ae5b",
       "content_type": "Report",

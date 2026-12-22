@@ -23977,6 +23977,35 @@
       "topic": "Markets",
       "url": "https://www.goldmansachs.com/insights/goldman-sachs-exchanges/what-investors-expect-from-trump"
     },
+    "https://www.goldmansachs.com/insights/goldman-sachs-exchanges/what-rising-rates-and-ai-mean-for-us-banks-and-asset-managers-in-2027": {
+      "content_hash": "f378383d7d83bf38dca5cd162b0f6a739553e9241669fae3031719d912ce2404",
+      "content_type": "Podcast",
+      "description": "Higher rates can help bank margins, but too many hikes may weigh on borrowing, Goldman Sachs Research analysts say on the Exchanges podcast.",
+      "fetched_at": "2026-12-22T19:22:42+00:00",
+      "file_path": "",
+      "lastmod": "2026-12-22T14:06:56.000Z",
+      "media": [
+        {
+          "kind": "video",
+          "local_path": "",
+          "poster": "https://www.goldmansachs.com/images/insights/goldman-sachs-exchanges/what-rising-rates-and-ai-mean-for-us-banks-and-asset-managers-in-2027/16x9.jpg",
+          "title": "Video",
+          "url": "https://video.goldmansachs.com/gsvideo/delivery/bcs/X26-74390_9666_Ep26-075_Exchanges_Ramsden_and_Blostein_FULL.mp4"
+        },
+        {
+          "kind": "transcript",
+          "local_path": "",
+          "poster": "",
+          "title": "Transcript",
+          "url": "https://www.goldmansachs.com/pdfs/insights/goldman-sachs-exchanges/what-rising-rates-and-ai-mean-for-us-banks-and-asset-managers-in-2027/transcript.pdf"
+        }
+      ],
+      "publish_date": "2026-12-22",
+      "removed": false,
+      "title": "What Rising Rates and AI Mean for US Banks and Asset Managers in 2027",
+      "topic": "Outlooks",
+      "url": "https://www.goldmansachs.com/insights/goldman-sachs-exchanges/what-rising-rates-and-ai-mean-for-us-banks-and-asset-managers-in-2027"
+    },
     "https://www.goldmansachs.com/insights/goldman-sachs-exchanges/what-the-ipo-boom-means-for-the-us-equity-outlook": {
       "content_hash": "2c03593f13929cbd460d11d20b80facffdb33fa3301eb12b16633700e081b686",
       "content_type": "Podcast",
@@ -50926,9 +50955,9 @@
       "content_hash": "f30f889376b80be2089eb56bac7f7f2786276393de2fae0082b968c48631ee77",
       "content_type": "Report",
       "description": "A year-end edition of Top of Mind, chronicling geopolitical developments, a new Fed regime, and AI. ",
-      "fetched_at": "2026-12-21T05:45:58+00:00",
+      "fetched_at": "2026-12-22T19:22:41+00:00",
       "file_path": "",
-      "lastmod": "2026-12-18T18:27:00.000Z",
+      "lastmod": "2026-12-22T15:39:23.000Z",
       "media": [
         {
           "kind": "pdf-report",
